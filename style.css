@@ -1,0 +1,103 @@
+/* Reset */
+body, h1, h2, h3, p, ul {
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+  color: #333;
+}
+
+/* Header */
+header {
+  background-color: pink;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+header h1 { margin-bottom: 10px; }
+nav ul { list-style: none; }
+nav ul li { display: inline; margin: 0 15px; }
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav ul li a.active {
+  border-bottom: 2px solid white;
+}
+
+/* Hero */
+.hero {
+  background-color: #ffe6f2;
+  text-align: center;
+  padding: 80px 20px;
+}
+.hero h2 { color: #ff3399; font-size: 2.5em; margin-bottom: 10px; }
+.hero button {
+  background-color: #ff3399;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1.2em;
+  border-radius: 25px;
+  cursor: pointer;
+}
+.hero button:hover { background-color: #e60073; }
+
+/* Content */
+.content { padding: 40px 20px; text-align: center; }
+.content h2 { color: #ff3399; margin-bottom: 20px; }
+
+/* Menu Grid */
+.menu-items {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.menu-items .item {
+  background: #ffe6f2;
+  padding: 20px;
+  border-radius: 15px;
+  width: 200px;
+}
+.menu-items img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Contact Form */
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: 0 auto 20px;
+  text-align: left;
+}
+form label { margin: 10px 0 5px; }
+form input, form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+form button {
+  background: #ff3399;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+form button:hover { background: #e60073; }
+
+/* Footer */
+footer {
+  background-color: pink;
+  text-align: center;
+  color: white;
+  padding: 15px;
+  margin-top: 30px;
+}
